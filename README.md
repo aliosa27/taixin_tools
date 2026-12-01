@@ -1,5 +1,10 @@
-Updated tool and firmware at 
-https://github.com/aliosa27/taixin-halow-bridge/
+> **Development has moved to [taixin-halow-bridge](https://github.com/aliosa27/taixin-halow-bridge).**
+>
+> - **Firmware:** patched TXW8301 HaLow bridge firmware with a built-in web UI, serial passthrough and fixes. Ready-built images are on its [releases page](https://github.com/aliosa27/taixin-halow-bridge/releases).
+> - **Taixin toolbox:** the desktop GUI tool (Windows, macOS, Linux) that replaces the Python scripts here. It finds bridges over Ethernet, flashes firmware, resets settings, and has NETAT console and NETLOG tabs for stock firmware. See its [README](https://github.com/aliosa27/taixin-halow-bridge/blob/main/tools/taixin-toolbox/README.md); downloads are on the same releases page.
+> - **Protocol and command notes**, moved from this repo's `docs/`: [NETAT](https://github.com/aliosa27/taixin-halow-bridge/blob/main/docs/netat-protocol.md), [NETLOG](https://github.com/aliosa27/taixin-halow-bridge/blob/main/docs/netlog-protocol.md), [WNB OTA](https://github.com/aliosa27/taixin-halow-bridge/blob/main/docs/wnb-ota-protocol.md), and the [2.x AT command reference](https://github.com/aliosa27/taixin-halow-bridge/blob/main/docs/at-commands-2x.md).
+>
+> The tools below (libnetat, the hgpriv web server, the OpenWrt LuCI app) stay here as they are.
 
 # Taixin LibNetat Tool v2.0 
 ## Overview
@@ -30,7 +35,7 @@ The Taixin LibNetat Tool v2.0 is a cross-platform network analysis and AT comman
 - **Interface Management**: Automatic or manual network interface selection
 - **Packet Capture**: Real-time packet monitoring with Scapy
 - **Timeout Management**: Configurable scan and response timeouts
-- **Dual Protocol Support**: [NetAT](docs/netat_protocol.md) for device configuration and [NetLog](docs/netlog_protocol.md) for log reception
+- **Dual Protocol Support**: [NetAT](https://github.com/aliosa27/taixin-halow-bridge/blob/main/docs/netat-protocol.md) for device configuration and [NetLog](https://github.com/aliosa27/taixin-halow-bridge/blob/main/docs/netlog-protocol.md) for log reception
 
 ## Installation
 
@@ -158,54 +163,7 @@ python3 libnetat.py eth0 --test-packet
 
 ## AT Commands
 
-### Production Commands (Set)
-The tool supports numerous production-level SET commands including:
-- `mode`, `ssid`, `keymgmt`, `psk` - Basic wireless configuration
-- `txpower`, `channel`, `freq_range` - RF parameters
-- `beacon_int`, `dtim_period` - AP timing parameters
-- `country_region`, `acs` - Regulatory and channel selection
-- `pair`, `unpair`, `pairing` - Device pairing functions
-- And many more...
-
-### Production Commands (Get)
-Query commands for retrieving device status:
-- `mode`, `ssid`, `rssi`, `conn_state` - Connection status
-- `sta_list`, `scan_list`, `bssid` - Network information
-- `battery_level`, `temperature` - Device health
-- `fwinfo`, `stainfo`, `signal` - System information
-
-### Debug Commands
-Advanced debugging and testing commands available in debug mode.
-
-### 2.x Firmware AT Commands
-The tool now supports the new 2.x firmware AT commands, including:
-
-#### Basic Networking
-- `wifimode` - Set working mode (ap/sta/apsta/wnbap/wnbsta)
-- `ssid`, `encrypt`, `key` - Configure connection settings
-- `pair`, `chan_list`, `bss_bw` - Network establishment
-
-#### Advanced Networking
-- `txpower` - Set maximum transmit power
-- `acktmo` - Set ACK timeout for long-distance communication
-- `unpair`, `aphide`, `scan`, `channel` - Network management
-
-#### Debug and System
-- `syscfg`, `fwupg`, `loaddef`, `sysdbg` - System configuration
-- `rst`, `jtag`, `tx_pwr_super`, `version` - Hardware control
-
-#### Hibernation and Power
-- `dsleep`, `wakeup` - Power management features
-
-#### Relay and Roaming
-- `r_ssid`, `r_key` - Relay network configuration
-- `roam` - Roaming network capabilities
-
-#### Network Testing
-- `iperf2`, `ping` - Network performance testing
-- `test_start`, `lo_freq`, `tx_start`, `tx_mcs` - RF testing
-
-For a complete reference, see [AT Commands 2.x Firmware Documentation](docs/at_commands_2x_firmware.md)
+The tool sends any AT command the firmware supports. The command reference for 2.x firmware has moved to [taixin-halow-bridge](https://github.com/aliosa27/taixin-halow-bridge/blob/main/docs/at-commands-2x.md).
 
 ## Configuration Files
 
