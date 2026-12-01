@@ -286,7 +286,7 @@ python3 libnetat.py eth0 --log-responses --log-file device_responses.log --comma
 
 ## License
 
-This tool is provided as-is for device management purposes. Use responsibly kids.
+This tool is provided as-is for device management purposes. Use responsibly kids. Licensing terms are under [Licensing](#licensing) below.
 
 ---
 
@@ -328,9 +328,11 @@ and you should be good to go!
 
 ## Licensing
 
-This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE-POLYFORM-NONCOMMERCIAL-1.0.0), like [taixin-halow-bridge](https://github.com/aliosa27/taixin-halow-bridge). The third-party libraries in `static/` keep their own (MIT) licences; see [`LICENSE`](LICENSE).
 
-You are free to use, modify, and distribute this software for non-commercial purposes, provided that proper attribution is given.
+You are free to use, modify, and share this software for personal, hobby, research, educational and other noncommercial purposes.
+
+Versions up to commit `72fc383` were published under CC BY-NC 4.0 and stay available under it.
 
 ### Commercial Use
 

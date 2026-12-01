@@ -1,0 +1,10 @@
+taixin_tools licensing
+
+Required Notice: Copyright 2024-2026 aliosa27 (https://github.com/aliosa27/taixin_tools)
+
+The work in this repository by aliosa27 is licensed under the PolyForm
+Noncommercial License 1.0.0; full text in LICENSE-POLYFORM-NONCOMMERCIAL-1.0.0.
+
+Not covered, and kept under their own licences:
+  - static/: third-party libraries (Bootstrap, jQuery, Chart.js, Moment.js and
+    the Chart.js Moment adapter), MIT licensed; see the notice in each file.

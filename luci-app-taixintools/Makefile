@@ -4,7 +4,7 @@ PKG_NAME:=luci-app-taixintools
 PKG_VERSION:=1.0.0
 PKG_RELEASE:=1
 
-PKG_LICENSE:=MIT
+PKG_LICENSE:=PolyForm-Noncommercial-1.0.0
 PKG_MAINTAINER:=aliosa27@aliosa27.me
 
 LUCI_TITLE:=LuCI Support for TaixinTools
